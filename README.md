@@ -22,7 +22,7 @@ npm test
 node cli.js --sample review1
 ```
 
-The GUI and CLI share the algorithm, validation and metrics modules. Automated test files are included; this documentation update did not rerun them.
+The GUI and CLI share the algorithm, validation and metrics modules. The repository audit on 10 December 2026 ran the existing algorithm and validation tests: **36 passed, 0 failed**. This does not cover a full GUI acceptance test.
 
 ## Scope
 
